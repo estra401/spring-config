@@ -1,2 +1,2 @@
-example:
-  message: "Hello, Config Server!"
+common:
+  message: "Общая конфигурация для всех сервисов"
