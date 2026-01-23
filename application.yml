@@ -1,2 +1,3 @@
-common:
-  message: "Общая конфигурация для всех сервисов"
+spring:
+  profiles:
+    active: dev
